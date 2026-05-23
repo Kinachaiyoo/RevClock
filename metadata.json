@@ -1,0 +1,6 @@
+{
+  "name": "RevAlarm",
+  "description": "Wake Up to Horsepower, car exhaust alarm clock",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
